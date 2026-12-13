@@ -11,7 +11,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@nestjs/common": "12.1.0",
+    "@nestjs/common": "12.6.3",
     "@nestjs/core": "12.1.0",
     "@nestjs/platform-fastify": "12.1.0",
     "@node-rs/argon2": "2.2.1",
